@@ -2,6 +2,8 @@
 
 A live Grok Bot animation for the NZXT Kraken LCD: your main Grok Bot works away in the center while your other bots walk by, chat, and huddle in the background.
 
+> **Note:** This is a standalone static animation. It is not connected to Grok Bot in any way, makes no API calls, and does not increase your Grok Bot usage.
+
 ![Preview](preview.png)
 
 ## Have your Grok Bot set this up automatically
