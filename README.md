@@ -1,5 +1,7 @@
 # Grok Bot NZXT Kraken Display
 
+Built with [Grok Bot](https://grok.com/refer/bot?code=ZHKJXJ6TKK39). That's my referral link: new US users 18+ get a 14-day free trial (card required, auto-renews unless canceled), and I get a credit if you sign up.
+
 A live Grok Bot animation for the NZXT Kraken LCD: your main Grok Bot works away in the center while your other bots walk by, chat, and huddle in the background.
 
 > **Note:** This is a standalone static animation. It is not connected to Grok Bot in any way, makes no API calls, and does not increase your Grok Bot usage.
